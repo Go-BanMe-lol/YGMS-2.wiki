@@ -5,7 +5,7 @@ You can do that by clicking on the latest release.
 (Install Fabric API if you don't have it)
 
 Next thing you want to do is open search and type %appdata%.
-Click on the first folder, and navigate to ./minecraft/mods
+Click on the first folder, and navigate to /.minecraft/mods
 
 Now you'll need to drop YGMS jar file into the mods folder.
 That's it.
