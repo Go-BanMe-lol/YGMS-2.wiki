@@ -1,2 +1,2 @@
 To use this mod you'll need to join the world/server where you have op(cheats enabled or rank that provides permission to use /gamemode command).
-All you have to do is press J(if doesn't work, check your keybinds). Menu will popup with "Yes" and "No" buttons. For some reason i made that "Yes" gives you creative, and "No" revokes it. Please note that if you're don't have permission to /gamemode command, YGMS will NOT work!
+All you have to do is press J(if doesn't work, check your keybinds). Menu will popup with "Yes" and "No" buttons. For some reason i made that "Yes" gives you creative, and "No" revokes it. Please note that if you don't have permission to /gamemode command, YGMS will NOT work!
